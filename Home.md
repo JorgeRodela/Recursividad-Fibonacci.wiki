@@ -1,4 +1,4 @@
-## Recursividad Fibonacci
+# Recursividad Fibonacci
 empieza con 0 y 1, y tiene la propiedad de que cada número subsiguiente de Fibonacci es la suma de los dos
 números Fibonacci anteriores. Esta serie ocurre en la naturaleza y describe una forma de espiral. La proporción
 de números de Fibonacci sucesivos converge en un valor constante de 1.618…, un número denominado proporción
@@ -35,7 +35,7 @@ que se utiliza la media dorada.
 *  }
 * }
 
-## Resultado:
+### Resultado:
 
 ![](https://lh3.googleusercontent.com/-G_swjz24DNk/Wn-ACxP2VuI/AAAAAAAAAFg/-lJymMmnGV4reWnBBvF8Kgqs8vOAqapEACJoC/w530-h626-n/fibonacci%2Bjava.png)
 
@@ -49,7 +49,7 @@ que se utiliza la media dorada.
 * m = int(input("Ingresa límite máximo de la sucesión: "))     
 * fib(m)
 
-## Resultado:
+### Resultado:
 ![](https://lh3.googleusercontent.com/-UQm272xZ6b0/Wn-CePxkj3I/AAAAAAAAAGE/gmRb-liaSkwmvtaRYR5DTQQIpfq7zAV0QCJoC/w530-h172-n/secuencia%2Bfibonacii%2Ben%2Bphyton.jpg)
 
 
